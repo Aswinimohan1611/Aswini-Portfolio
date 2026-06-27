@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aswini M | Portfolio</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#333;
+}
+
+/* Navbar */
+
+nav{
+    width:100%;
+    background:#0f172a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    position:fixed;
+    top:0;
+    z-index:1000;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h3{
+    margin:20px 0;
+    font-size:28px;
+}
+
+.hero p{
+    width:700px;
+    max-width:90%;
+    line-height:28px;
+}
+
+.btn{
+    margin-top:30px;
+    display:inline-block;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:white;
+    color:#2563eb;
+}
+
+/* Sections */
+
+section{
+    padding:80px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2563eb;
+}
+
+/* About */
+
+.about p{
+    font-size:18px;
+    line-height:32px;
+    text-align:center;
+}
+
+/* Skills */
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.skill-box{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.skill-box:hover{
+    transform:translateY(-10px);
+}
+
+.skill-box i{
+    font-size:45px;
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+/* Internship */
+
+.internship{
+    background:white;
+    border-radius:10px;
+    padding:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.internship h3{
+    color:#2563eb;
+}
+
+.internship ul{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.internship li{
+    margin:10px 0;
+}
+
+/* Projects */
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+
+.project{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-10px);
+}
+
+.project h3{
+    color:#2563eb;
+}
+
+/* Education */
+
+.education{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.edu-box{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+/* Certificates */
+
+.certificates ul{
+    width:500px;
+    max-width:100%;
+    margin:auto;
+}
+
+.certificates li{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:20px;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:40px;
+}
+
+.hero h3{
+    font-size:22px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>Aswini M</h2>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#internship">Internship</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Hi, I'm Aswini M</h1>
+
+<h3>Machine Learning & Data Science Student</h3>
+
+<p>
+Passionate about Machine Learning, Data Analytics, Python, and Artificial Intelligence. I enjoy solving real-world problems through data-driven solutions.
+</p>
+
+<a href="#" class="btn">Download Resume</a>
+
+</section>
+
+<section id="about" class="about">
+
+<h2>About Me</h2>
+
+<p>
+I am pursuing B.Tech in Artificial Intelligence and Data Science with hands-on internship experience at NSIC. I have experience in Python, SQL, Machine Learning, Data Analysis, and Data Visualization. I enjoy learning new technologies and building intelligent applications.
+</p>
+
+</section>
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="skills-container">
+
+<div class="skill-box">
+<i class="fa-brands fa-python"></i>
+<h3>Programming</h3>
+<p>Python<br>SQL</p>
+</div>
+
+<div class="skill-box">
+<i class="fa-solid fa-chart-column"></i>
+<h3>Libraries</h3>
+<p>Pandas<br>NumPy<br>Matplotlib<br>Scikit-learn</p>
+</div>
+
+<div class="skill-box">
+<i class="fa-solid fa-robot"></i>
+<h3>Machine Learning</h3>
+<p>Regression<br>Classification<br>Clustering</p>
+</div>
+
+<div class="skill-box">
+<i class="fa-solid fa-laptop-code"></i>
+<h3>Tools</h3>
+<p>VS Code<br>Google Colab<br>Jupyter Notebook</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="internship">
+
+<h2>Internship</h2>
+
+<div class="internship">
+
+<h3>Data Science & Analytics Intern</h3>
+
+<h4>National Small Industries Corporation (NSIC)</h4>
+
+<ul>
+
+<li>Performed Data Preprocessing.</li>
+
+<li>Conducted Exploratory Data Analysis.</li>
+
+<li>Worked with Python for Data Analysis.</li>
+
+<li>Analyzed datasets and generated business insights.</li>
+
+<li>Learned real-world Machine Learning workflows.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project-container">
+
+<div class="project">
+
+<h3>Traffic Accident Prediction</h3>
+
+<p>
+Developed a Random Forest Machine Learning model for accident prediction with 74% accuracy. Used feature scaling, label encoding, Pandas, Scikit-learn, and Matplotlib.
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Medical Insurance Cost Prediction</h3>
+
+<p>
+Built a Regression model to predict insurance costs using Python and Scikit-learn. Applied data preprocessing and evaluated performance using the R² metric.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="education">
+
+<div class="edu-box">
+
+<h3>B.Tech AI & Data Science</h3>
+
+<p>Dhaanish Ahmed College of Engineering</p>
+
+<p>2023 - 2027</p>
+
+</div>
+
+<div class="edu-box">
+
+<h3>HSC</h3>
+
+<p>Vaani Matric Hr. Sec. School</p>
+
+<p>2022 - 2023</p>
+
+</div>
+
+<div class="edu-box">
+
+<h3>SSLC</h3>
+
+<p>Vaani Matric Hr. Sec. School</p>
+
+<p>2020 - 2021</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="certificates">
+
+<h2>Certifications</h2>
+
+<ul>
+
+<li>Python for Data Science - Skilling Academy</li>
+
+<li>The Joy of Computing Using Python - NPTEL</li>
+
+</ul>
+
+</section>
+
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p><i class="fa-solid fa-envelope"></i> ashwinimohan1611@gmail.com</p>
+
+<p><i class="fa-solid fa-phone"></i> +91 9080519352</p>
+
+<p><i class="fa-brands fa-linkedin"></i> LinkedIn</p>
+
+</section>
+
+<footer>
+
+© 2026 Aswini M | Portfolio Website
+
+</footer>
+
+</body>
+</html>
